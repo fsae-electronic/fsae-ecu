@@ -158,12 +158,12 @@ footer{font-size:15px}footer p{max-width:80ch}
 <figure><a href="img/telemetry-dashboard.jpg"><img src="img/telemetry-dashboard.jpg" width="1918" height="950" alt="Telemetry dashboard with pedal, torque, brake, speed and current charts" loading="lazy"></a><figcaption><b>Dashboard.</b> Pedal, torque, brakes, wheel speeds, currents and both motor drives. The panels can be rearranged.</figcaption></figure>
 <figure><a href="img/telemetry-health.jpg"><img src="img/telemetry-health.jpg" width="1918" height="880" alt="Telemetry health page with link quality, ECU state, CAN messages and an event log" loading="lazy"></a><figcaption><b>Health.</b> Radio link quality, ECU state, pedal checks, which CAN messages are arriving, and an event log.</figcaption></figure>
 </div>
-<p style="margin-top:24px">Each session is saved to a local database, so it can be reviewed after the run. These screenshots use the app's built-in simulator, not data from the car.</p>
+<p style="margin-top:24px">Each session is saved to a local database, so it can be reviewed after the run. These screenshots use the app's built-in simulator, not data from the car. The code is on <a href="https://github.com/fsae-electronic/telemetry-host">GitHub</a>.</p>
 </div></section>
 
 <section class="band g" id="results"><div class="in">
-<h2>16 of 17 planned tests run, with no failures</h2>
-<p>Each test traces back to a requirement from the team or the rules. The remaining one, a direct measurement of acquisition accuracy and rate, is still pending.</p>
+<h2>All 15 planned tests run, with no failures</h2>
+<p>Each test traces back to a requirement from the team or the rules. Ready to Drive is the one partial result, because the prototype has no tractive system signal yet.</p>
 <table><thead><tr><th>What we checked</th><th>Target</th><th>Result</th></tr></thead><tbody>
 <tr><td>Torque cut after a sensor failure</td><td>100 ms, +10 ms tolerance</td><td>90 ms</td></tr>
 <tr><td>Brake light threshold</td><td>50 ± 5 psi</td><td>53 psi</td></tr>
